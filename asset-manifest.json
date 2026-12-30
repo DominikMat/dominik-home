@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/dominik-home/static/css/main.14e836b6.css",
-    "main.js": "/dominik-home/static/js/main.77315958.js",
+    "main.css": "/dominik-home/static/css/main.1a9f34f8.css",
+    "main.js": "/dominik-home/static/js/main.9b9e9037.js",
     "static/js/453.7d135dbe.chunk.js": "/dominik-home/static/js/453.7d135dbe.chunk.js",
     "index.html": "/dominik-home/index.html",
-    "main.14e836b6.css.map": "/dominik-home/static/css/main.14e836b6.css.map",
-    "main.77315958.js.map": "/dominik-home/static/js/main.77315958.js.map",
+    "main.1a9f34f8.css.map": "/dominik-home/static/css/main.1a9f34f8.css.map",
+    "main.9b9e9037.js.map": "/dominik-home/static/js/main.9b9e9037.js.map",
     "453.7d135dbe.chunk.js.map": "/dominik-home/static/js/453.7d135dbe.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.14e836b6.css",
-    "static/js/main.77315958.js"
+    "static/css/main.1a9f34f8.css",
+    "static/js/main.9b9e9037.js"
   ]
 }
