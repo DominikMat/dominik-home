@@ -7,11 +7,11 @@ import { Hash } from 'crypto';
 import { transform } from 'typescript';
 
 function App() {
+
+  /* Decide number of particles based on users hardware */
   const [sphParticleNumber] = useState<number>(() => {
-    // 1. Safety check for SSR (Server Side Rendering) or weird environments
     if (typeof navigator === 'undefined') return 0; 
 
-    // 2. User Agent Check
     const ua = navigator.userAgent || '';
     const isMobile =
       /Mobi|Android|iPhone|iPad|iPod|Windows Phone/.test(ua) ||
@@ -26,13 +26,11 @@ function App() {
     const effectiveType = connection ? connection.effectiveType : '';
     const slowNetwork = effectiveType && /(2g|3g)/.test(effectiveType);
 
-    // 4. The Decision Logic
     let particleNum = 512
     if (isMobile || saveData || slowNetwork) particleNum = 0
     else if (hw < 2 || mem < 2) particleNum = 128
 
-    console.log(`SPH Init: Mobile=${isMobile}, HW=${hw}, Mem=${mem}, Enabled=${particleNum!=0},with particle num=${particleNum}`);
-    
+    console.log(`SPH Init: Mobile=${isMobile}, HW=${hw}, Mem=${mem}, Enabled=${particleNum!=0},with particle num=${particleNum}`);    
     return particleNum;
   });
 
@@ -71,28 +69,12 @@ function App() {
       }}> 
         {/* CONDITIONAL RENDERING */}
         {!hasInteracted ? (
-          <p style={{
-            color: '#ffffff7c',
-            fontSize: '1.25ch',
-            pointerEvents: 'none',
-            opacity: 0.8,
-            transition: 'opacity 0.3s'
-          }}> 
+          <p id="click-planet-text"> 
             Click the planet! 
           </p>
         ) : (
-          <button 
+          <button id="reset-planet-text"
             onClick={handleReset}
-            style={{
-              background: 'rgba(0,0,0,0.05)',
-              border: '1px solid rgba(255,255,255,0.15)',
-              borderRadius: '8px',
-              color: 'rgba(255,255,255,0.3)',
-              padding: '6px 12px',
-              cursor: 'pointer',
-              backdropFilter: 'blur(4px)',
-              transition: 'all 0.2s'
-            }}
             onMouseOver={(e) => { 
               e.currentTarget.style.borderColor = '#fff';
               e.currentTarget.style.backgroundColor = 'rgba(0,0,0,0.3)';

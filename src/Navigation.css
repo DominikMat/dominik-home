@@ -1,5 +1,5 @@
 /* =================================================== */
-/* 1. CENTROWANIE I GŁÓWNA STRUKTURA */
+/* STRUCTURE (CENTERING
 /* =================================================== */
 
 .portfolio-center-container {
@@ -16,7 +16,7 @@
 }
 
 /* =================================================== */
-/* 2. TYTUŁ I GÓRNA LINIA (STATYCZNE) */
+/* TITLE & TOP LINE
 /* =================================================== */
 
 .top-line {
@@ -45,18 +45,15 @@
 }
 
 /* =================================================== */
-/* 3. BLOK MENU (LINIA + LINKI) */
+/* BLOCK MENU
 /* =================================================== */
 
-/* Ten kontener tworzy "małe wcięcie" (gap) */
 .menu-container {
-    /* To jest to "małe wcięcie" (0.5rem) pod "Dominik Mat" */
     margin-top: 1rem; 
     display: flex;
     gap: 30px; 
 }
 
-/* 3a. ANIMOWANA LINIA */
 .animated-line {
     min-width: 4px;
     max-width: 4px; 
@@ -64,7 +61,6 @@
     transition: height 2s ease-out;
 }
 
-/* 3b. KONTENER LINKÓW */
 .links-wrapper {
     z-index: 999;
 }
@@ -139,6 +135,7 @@
     background-color: transparent;
     text-align: left;
     margin-bottom: 20px;
+    cursor: pointer;
 
     opacity: 0;
     animation: enterText 1s ease-out forwards;
@@ -158,13 +155,12 @@
 .project-card-selected {
     min-width: 70ch;
     padding: 20px;
-    border-radius: 5px;
+    /* border-radius: 5px; */
     padding-top: 1px;
     padding-bottom: 1px;
-    background-color: rgba(128, 128, 128, 0.3);
+    background-color: rgba(128, 128, 128, 0.05);
+    border-left: 10px solid rgba(0,0,0,0.3);
     transition: opacity 200ms ease, transform 200ms ease;
-    border-left: 1px solid black;
-    border-right: 1px solid black;
     display: flex;
     flex-direction: row;
 
@@ -242,7 +238,7 @@
 }
 
 /* =================================================== */
-/* 4. KEYFRAMES (ANIMACJE) */
+/* ANIMATIONS
 /* =================================================== */
 
 /* Animacja pojawiania się tekstu (bez zmian) */
@@ -261,7 +257,7 @@
         background-color: rgba(128, 128, 128, 0.05);
     }
     to { 
-        background-color: rgba(128, 128, 128, 0.3);
+        background-color: rgba(128, 128, 128, 0.2);
     }
 }
 @keyframes enterPicture {

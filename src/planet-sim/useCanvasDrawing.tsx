@@ -5,14 +5,6 @@ import { ParticleState, CircleData } from './types';
 import { SurfaceArc } from './useGasketSetup';
 import * as settings from './SimulationSettings';
 
-// let gasketImgLoaded = false;
-// const gasketSvgPath = '/dominik-home/apoll_gasket.svg';
-// const gasketSvg = new Image();
-
-// gasketSvg.onload = () => { gasketImgLoaded = true; };
-// gasketSvg.onerror = (e) => { console.error('Błąd ładowania obrazu', e); };
-// gasketSvg.src = gasketSvgPath;
-
 export const useCanvasDrawing = (
     size: number, 
     gasketArcs: SurfaceArc[],
@@ -22,7 +14,6 @@ export const useCanvasDrawing = (
     sphEnabled: boolean
 ) => {
 
-    // 5. RYSOWANIE NA CANVAS (Gasket + SPH)
     const drawAll = useCallback((ctx: CanvasRenderingContext2D, currentRotation: number, particlesRef: RefObject<ParticleState[]>) => {
 
         ctx.clearRect(0, 0, size, size);
@@ -33,28 +24,6 @@ export const useCanvasDrawing = (
         ctx.translate(center, center);
         ctx.rotate(currentRotation);
         ctx.translate(-center, -center);
-        
-        // --- Draw gasket SVG ---
-        // if (gasketImgLoaded) {
-        //     const box = planetData.r * 2;
-        //     const scale = Math.max(box / gasketSvg.width, box / gasketSvg.height);
-        //     const dw = gasketSvg.width * scale;
-        //     const dh = gasketSvg.height * scale;
-        //     const dx = planetData.x - dw / 2;
-        //     const dy = planetData.y - dh / 2;
-        //     ctx.drawImage(gasketSvg, dx, dy, dw, dh);
-        // }
-    
-        // --- Erasme sliced holes in svg ---
-        // ctx.globalCompositeOperation = 'destination-out';
-        // ctx.fillStyle = '#000'
-        // for (let i = 0; i < sliceHoles.length; i++) {
-        //     let h = sliceHoles[i];
-        //     ctx.beginPath();
-        //     ctx.arc(h.x, h.y, h.r, 0, Math.PI*2);
-        //     ctx.closePath();
-        //     ctx.fill();
-        // }
         
         ctx.restore();
 
@@ -68,17 +37,6 @@ export const useCanvasDrawing = (
             });
         }
 
-        // --- Draw Collision Surface ---
-        // ctx.strokeStyle = '#000000';
-        // ctx.lineWidth = settings.SURFACE_WIDTH;
-        // gasketArcs.forEach((arc,idx) => {
-        //     if (arc.enabled && arc.surface) {
-        //         ctx.beginPath();
-        //         if (arc.fullCircle) ctx.arc(arc.x, arc.y, arc.r, 0, 2 * Math.PI);
-        //         else ctx.arc(arc.x, arc.y, arc.r, arc.angleStart, arc.angleStart+arc.angleSpan);
-        //         ctx.stroke();
-        //     }
-        // });
         ctx.strokeStyle = '#000000';
         gasketArcs.forEach((arc,idx) => {
             if (arc.enabled) {
@@ -90,8 +48,8 @@ export const useCanvasDrawing = (
             }
         });
 
-        // --- Rysowanie Sfery destrukcji ---
-        ctx.strokeStyle = '#b1b1b1ff'
+        // draw mouse destruction raduis
+        ctx.strokeStyle = 'white'
         ctx.lineWidth = 4;
         ctx.fillStyle = '#86868636';
 

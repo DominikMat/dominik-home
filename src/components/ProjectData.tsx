@@ -29,13 +29,100 @@ export interface ProjectInfo {
 }
 
 export const ProjectData: ProjectInfo[] = [
+    // ericsson
+    {
+    title: 'Work for Ericsson S.A',
+    tag: 'Work',
+    startDate: '2026',
+    endDate: '2027',
+    description: 'Work for swedish telecom giant Ericsson S.A (mainly web dev)',
+    images: [
+        { path: '/dominik-home/images/ericsson-logo.png', aspect: 1 },
+    ],
+    details: `
+        Support and maintainence of a web-based policy configurator tool, details barred by NDA :)
+        I specialized in visual aspects, UX improvements, and bug fixing.
+    `,
+    stats: [
+    ],
+    links: [
+        // {title: "Github repo", url:'https://github.com/DominikMat/String-Art-Robot-V2', filePath:''},
+    ],
+        galleryAspectMult: 20,
+    },
+    // web traffic simulator
+    {
+    title: 'Web Traffic Simulator',
+    tag: 'Computer Program',
+    startDate: '2026',
+    endDate: '2026',
+    description: 'A full simulation of road traffic and interactions with infrastructure (bachelor thesis)',
+    images: [
+        // { path: '/dominik-home/images/trains/title.png', aspect: 9/7 },
+    ],
+    details: `
+        Web traffic simulation is a micro-level simulation of drivers on realistic and fully customizable road networks.
+        Almost all aspects are configurable by the user, including intersection connection number, type, traffic lights and their phases, zebra crossing and their crossing rates, driver aggressivness, and so on.
+        The programs supprots running full simulation for extended periods and gathers statistics for analysis.
+    `,
+    stats: [
+    ],
+    links: [
+        {title: "Live website link", url:'https://web-traffic-simulator.netlify.app/', filePath:''},
+    ],
+        galleryAspectMult: 20,
+    },
+    // io
+    {
+    title: 'Postgraduate recruitation system',
+    tag: 'Computer Program',
+    startDate: '2026',
+    endDate: '2026',
+    description: 'Web based system for managing postgraduate recruitation for AGH University',
+    images: [
+        // { path: '/dominik-home/images/ericsson-logo.png', aspect: 1 },
+    ],
+    details: `
+        A competiton between teams in Software Engineering class to create a system for managing postgraduate recruitation for actual use in our Univeristy.
+        I was part of a 6 person team, focused on frontend aspects. Built on React+TS, backend in Django+Python+postgres.
+    `,
+    stats: [
+    ],
+    links: [
+        {title: "Github repo", url:'https://github.com/G-Gru/Ledwo-Zrekrutowani', filePath:''},
+    ],
+        galleryAspectMult: 20,
+    },
+    // string art robot V2
+    {
+    title: 'String Art Robot V2',
+    tag: 'Engineering',
+    startDate: '2026',
+    endDate: '2026',
+    description: 'A new interation of the string art robot',
+    images: [
+        // { path: '/dominik-home/images/ericsson-logo.png', aspect: 1 },
+    ],
+    details: `
+        A new iteration on the previous string art robot, made for a university class 
+        across a semester. Improvement include: using actual bearing, hall sensors for detecting rotations, better components, more time, and most importantly - my own proper 3D printer without a time cap.
+        The robot has a LCD screen with a full working menu, initialization and testing protocols. String designes are created with a external website and loaded onto a SD card,
+        the format is parsed and printed by the robot.
+    `,
+    stats: [
+    ],
+    links: [
+        {title: "Github repo", url:'https://github.com/DominikMat/String-Art-Robot-V2', filePath:''},
+    ],
+        galleryAspectMult: 20,
+    },
     // layer trains
     {
     title: 'Layer Trains',
     tag: 'Computer Program',
     startDate: '2025/6',
     endDate: '2025/6',
-    description: 'a program (game?) to draw realisticly sloped roads on real life terrain',
+    description: 'a program to draw realisticly sloped roads on real life terrain',
     images: [
         { path: '/dominik-home/images/trains/title.png', aspect: 9/7 },
         { path: '/dominik-home/images/trains/game2.png', aspect: 135/80 },
@@ -44,7 +131,6 @@ export const ProjectData: ProjectInfo[] = [
         { path: '/dominik-home/images/trains/finaly_a_prototype.png', aspect: 135/80 },
     ],
     details: `
-        CURRENTLY UNFINISHED.
         A idea for playing around with OpenGL (GLFW), turns out doing anything interesting
         from such low-level software involves basically writing your own game engine, so this project 
         took around 1.5 months of active developement - the engine part supports custom ui with anchoring, text,

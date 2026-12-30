@@ -1,5 +1,5 @@
 body {
-  background-color: #317873; 
+  background-color: turquoise; 
   font-family: 'Necto Mono', monospace;
   color: #000000;
   margin: 0;
@@ -7,4 +7,23 @@ body {
   
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+#click-planet-text {
+  color: #3f3f3f7c;
+  font-size: 1.25ch;
+  pointer-events: none;
+  opacity: 0.8;
+  transition: opacity 0.3s;
+}
+
+#reset-planet-text {
+  background: rgba(0,0,0,0.05);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 8px;
+  color: rgba(255,255,255,0.6);
+  padding: 6px 12px;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+  transition: all 0.2s;
 }

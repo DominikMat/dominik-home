@@ -10,10 +10,11 @@ interface ProjectLive {
     lesserSite: boolean;
 }
 const ProjectsLive: ProjectLive[] = [
+    { title: "Web Traffic Simulator (bachelor)", link: 'https://web-traffic-simulator.netlify.app/', lesserSite:false},
     { title: "Telly UnAmericanizer", link: 'https://dominikmat.github.io/telly-unamericanizer/', lesserSite:false},
     { title: "Telly vision", link: '/dominik-home/telly-vision-cpy/index.html', lesserSite:false},
     { title: "Simple Gear Calculator", link: 'https://dominikmat.github.io/simple-gear-calculator/', lesserSite:false},
-    { title: "Old project webstie", link: 'https://dominikmat.github.io/portfolio_website/', lesserSite:false},
+    { title: "Old project webstie", link: 'https://dominikmat.github.io/portfolio_website/', lesserSite:true},
     { title: "Arc collisions HTML", link: '/dominik-home/circle-collisions/index.html', lesserSite:true},
     { title: "Softbody Simulation HTML", link: '/dominik-home/softbody simulation/index.html', lesserSite:true},
     { title: "Gravity Simulation HTML", link: '/dominik-home/gravity simulation/index.html', lesserSite:true},
@@ -34,7 +35,7 @@ const Navigation: React.FC = () => {
             case '/about': 
                 setLineHeight(260); break;
             case '/live': 
-                setLineHeight(ProjectsLive.length * 75); break;
+                setLineHeight(ProjectsLive.length * 70); break;
             case '/projects': 
                 setLineHeight(ProjectData.length * 132.5); break;
             default: 
@@ -85,7 +86,7 @@ const Navigation: React.FC = () => {
                     <p> hello internet! </p>
                     <p> I'm Dominik, I like </p>
                     <p> making simulations, small games, </p>
-                    <p> and graphics programming :) </p>
+                    <p> and web developement :) </p>
                     <p> I'm a CS student from Poland </p>
                 </div>
             } />    

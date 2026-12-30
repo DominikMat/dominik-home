@@ -32,9 +32,8 @@ export const useMouseHandler = (
             mousePosRef.current.y = mouseY;
         };
         
-
-
-        // 2. OBSŁUGA RUCHU (nadal potrzebna do aktualizacji mouseData dla SPH)
+        
+        // handle mouse movement
         const handleMouseMove = (event: MouseEvent) => {
             const rect = canvas.getBoundingClientRect();
             const mouseX = event.clientX - rect.left;
